@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const goal = document.getElementById('goal').value;
         const experience = document.getElementById('experience').value;
         const focus = document.getElementById('focus').value;
+        const userNotes = document.getElementById('userNotes').value;
 
         const equipmentCheckboxes = document.querySelectorAll('input[name="equipment"]:checked');
         const equipment = Array.from(equipmentCheckboxes).map(cb => cb.value);
@@ -31,7 +32,8 @@ document.addEventListener('DOMContentLoaded', function () {
             goal: goal,
             experience: experience,
             equipment: equipment,
-            focus: focus
+            focus: focus,
+            userNotes: userNotes
         };
 
         try {
